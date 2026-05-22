@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #111;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    text-align: center;
+}
+#display {
+    font-size: 50px;
+    margin: 20px 0;
+}
+.buttons button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background: cyan;
+    cursor: pointer;
+    font-size: 16px;
+}
+.buttons button:hover {
+    background: orange;
+}
+#laps {
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
